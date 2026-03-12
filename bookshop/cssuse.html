@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cssuse</title>
+    <style>
+      body::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: url("https://images.ctfassets.net/23aumh6u8s0i/5gieAxw4n3rxYsyjaAnhGm/aa67599b991ad67b3241bf730fc2a131/security_programming_hero.jpg")
+          center/cover no-repeat;
+        filter: blur(3px);
+        z-index: -1;
+      }
+      .container {
+        color: rgb(120, 205, 87);
+      }
+      h1 {
+        text-decoration: underline;
+      }
+      .a1 {
+        font-style: oblique;
+        font-size: 25px;
+        color: rgb(122, 226, 226);
+      }
+      .a2 {
+        font-style: normal;
+        font-size: 25px;
+        color: rgb(161, 187, 33);
+      }
+      .a3 {
+        font-style: italic;
+        font-size: 25px;
+        color: rgb(218, 225, 8);
+      }
+      img {
+        height: 100px;
+        width: 400px;
+
+        border-radius: 10px;
+      }
+      .imge {
+        height: 100px;
+        width: 400px;
+
+        margin: auto;
+      }
+      .imgg {
+        color: cadetblue;
+      }
+      .lin {
+        color: darkorange;
+      }
+      a {
+        border: 2px solid #0a0a0a;
+        color: rgb(236, 244, 244);
+      }
+      #linki {
+        display: flex;
+        justify-content: space-around;
+      }
+      .styl {
+        background-color: burlywood;
+        border-radius: 5px;
+        color: darkgreen;
+        text-decoration: none;
+        box-shadow: 0px 0px 10px chartreuse;
+        border: none;
+        transition: all 0.25s ease;
+      }
+      .styl:hover {
+        transform: scale(1.2);
+      }
+      .b1 {
+        background-color: aqua;
+        height: 100px;
+        width: 100px;
+        position: relative;
+        z-index: 5;
+      
+      }
+      .b2 {
+       background-color: chocolate;
+        height: 100px;
+        width: 100px;
+        margin: 20px 10px;
+        position: absolute;
+        left: 50px;
+        
+        
+    }
+    .b2:hover{
+        scale: 1.2;
+        z-index: 10;
+    }
+    .b1:hover{
+scale: 1.2;
+z-index: 50;
+    }
+    .boxes{
+        position: relative;
+        display: flex;
+
+      }
+      .bo{
+        color: aquamarine;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>1 .Use of different font and text style</h1>
+      <p class="a1">This text is written using this font : oblique.</p>
+      <p class="a2">This text is written using this font : normal.</p>
+      <p class="a3">This text is written using this font : italic.</p>
+    </div>
+    <div class="cont">
+      <h1 class="imgg">
+        2. Set a background image for both the page and single element on the
+        page :
+      </h1>
+      <div class="imge">
+        <img src="https://wallpaperaccess.com/full/3641747.jpg" alt="" />
+      </div>
+      <h1 class="lin">3. Define styles for links :</h1>
+      <div id="linki">
+        <a href="/" class="silk"> this is simple link </a>
+        <a href="/" class="styl"> this is styled link </a>
+      </div>
+      <h1 class="bo">4. Working with layers :</h1>
+      <div class="boxes">
+        <div class="b1"> Z-index 50 </div>
+        <div class="b2"> Z-index 10</div>
+      </div>
+    </div>
+  </body>
+</html>
